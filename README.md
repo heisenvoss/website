@@ -1,4 +1,4 @@
-# Heisen Voss Corp - Coming Soon 
+# Heisen Voss Corp
 
 Group Businesses
 
