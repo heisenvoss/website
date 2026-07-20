@@ -1,5 +1,13 @@
-# Heisen Voss Corp - Coming Soon Landing Page
+# Heisen Voss Corp - Coming Soon 
 
-A simple, modern coming soon landing page for Heisen Voss Corp.
+Group Businesses
 
-#
+Heisen Voss Research
+Kosen Transmat
+Honest Mark
+Volium Kratos
+Privacy Science
+Bad Angel
+Trading Subsidiary
+Kosen Quantum
+Kosen Continuum
